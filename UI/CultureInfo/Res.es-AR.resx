@@ -1,0 +1,948 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="A las:" xml:space="preserve">
+    <value>A las:</value>
+  </data>
+  <data name="Acceso" xml:space="preserve">
+    <value>Acceso</value>
+  </data>
+  <data name="Acceso:" xml:space="preserve">
+    <value>Acceso:</value>
+  </data>
+  <data name="ACERCA DE" xml:space="preserve">
+    <value>Sistema creado por Bernal, Leandro Ariel para proyecto integrador de tercer año para las asignaturas Ingenieria de Software y Trabajo de Diploma
+
+Medical Center Management System es un sistema de gestion de turnos y administracion de centro medicos creado con el objetivo de facitlitar el trabajo y aumentar la eficiencia. El sistema propone una interfaz estetica limpia y simple para su mejor entendimiento con el usuario. Sus funciones constan en funciones ABM para usuarios, pacientes y  profesionales al igual que la solicitudes de turnos. 
+
+El sistema esta creado en C# Windows Forms con .NET Framework hace uso de una base de datos SQL en SQL Server para almacenar asi las cada variable que se mueva por la misma  en distintas clases que conforman el apartado tecnico del programa compuesto por capas o biblotecas de clases.
+
+Se espera que el programa cumpla con las espectativas puestas por la universidad a la que se le entrega.</value>
+  </data>
+  <data name="Acerca del sistema" xml:space="preserve">
+    <value>Acerca del sistema</value>
+  </data>
+  <data name="Agenda" xml:space="preserve">
+    <value>Agenda</value>
+  </data>
+  <data name="Agregar Observacion" xml:space="preserve">
+    <value>Agregar Observacion</value>
+  </data>
+  <data name="Agregar permiso" xml:space="preserve">
+    <value>Agregar permiso</value>
+  </data>
+  <data name="Agregar permisos" xml:space="preserve">
+    <value>Agregar permisos</value>
+  </data>
+  <data name="Altura" xml:space="preserve">
+    <value>Altura</value>
+  </data>
+  <data name="Altura:" xml:space="preserve">
+    <value>Altura:</value>
+  </data>
+  <data name="Apellido" xml:space="preserve">
+    <value>Apellido</value>
+  </data>
+  <data name="Apellido y Nombre:" xml:space="preserve">
+    <value>Apellido y Nombre:</value>
+  </data>
+  <data name="Apellido:" xml:space="preserve">
+    <value>Apellido:</value>
+  </data>
+  <data name="Aplicar Datos" xml:space="preserve">
+    <value>Aplicar Datos</value>
+  </data>
+  <data name="Aplicar para:" xml:space="preserve">
+    <value>Aplicar para:</value>
+  </data>
+  <data name="Atencion" xml:space="preserve">
+    <value>Atencion</value>
+  </data>
+  <data name="Atencion particular" xml:space="preserve">
+    <value>Atencion particular</value>
+  </data>
+  <data name="Atencion por Obra Social" xml:space="preserve">
+    <value>Atencion por Obra Social</value>
+  </data>
+  <data name="Atencion por:" xml:space="preserve">
+    <value>Atencion por:</value>
+  </data>
+  <data name="Año" xml:space="preserve">
+    <value>Año</value>
+  </data>
+  <data name="Bienvenido" xml:space="preserve">
+    <value>Bienvenido</value>
+  </data>
+  <data name="BITACORA Bloqueado" xml:space="preserve">
+    <value>gasto sus intentos para iniciar sesion y fue bloquedo del sistema</value>
+  </data>
+  <data name="BITACORA Cam Clave" xml:space="preserve">
+    <value>cambio su contraseña en el modulo 'Cambiar Contraseña'</value>
+  </data>
+  <data name="BITACORA Crear Rol" xml:space="preserve">
+    <value>creo un nuevo rol en el modulo 'Roles y Accesibilidad'</value>
+  </data>
+  <data name="BITACORA Crear Turno" xml:space="preserve">
+    <value>creo un turno en el modulo 'Crear Turno'</value>
+  </data>
+  <data name="BITACORA Crear Usu" xml:space="preserve">
+    <value>creo un nuevo usuario en el modulo 'Usuarios'</value>
+  </data>
+  <data name="BITACORA Eli Pac" xml:space="preserve">
+    <value>elimino a un paciente en el modulo 'Pacientes'</value>
+  </data>
+  <data name="BITACORA Eli Prof" xml:space="preserve">
+    <value>elimino a un profesional en el modulo 'Usuarios'</value>
+  </data>
+  <data name="BITACORA Eli Rol" xml:space="preserve">
+    <value>elimino un rol en el modulo 'Roles y Accesibilidad'</value>
+  </data>
+  <data name="BITACORA Eli Usu" xml:space="preserve">
+    <value>elimino a un usuario en el modulo 'Usuarios'</value>
+  </data>
+  <data name="BITACORA Login" xml:space="preserve">
+    <value>ingreso al sistema</value>
+  </data>
+  <data name="BITACORA Logout" xml:space="preserve">
+    <value>salio del sistema</value>
+  </data>
+  <data name="BITACORA Mod Pac" xml:space="preserve">
+    <value>modifico los datos de un paciente en el modulo 'Pacientes'</value>
+  </data>
+  <data name="BITACORA Mod Prof" xml:space="preserve">
+    <value>modifico los datos laborales de un profesional en el modulo 'Profesionales'</value>
+  </data>
+  <data name="BITACORA Mod Usu" xml:space="preserve">
+    <value>modifico los datos de un usuario en el modulo 'Usuarios'</value>
+  </data>
+  <data name="BITACORA Pac Atendido" xml:space="preserve">
+    <value>atendio exitosamente a un paciente en el modulo 'Atencion'</value>
+  </data>
+  <data name="BITACORA Reg Pac" xml:space="preserve">
+    <value>registro a un nuevo paciente en el modulo 'Pacientes'</value>
+  </data>
+  <data name="BITACORA Reg Prof" xml:space="preserve">
+    <value>registro a un nuevo profesional en el modulo 'Usuarios'</value>
+  </data>
+  <data name="BITACORA Turno Can" xml:space="preserve">
+    <value>cancelo un turno en el modulo 'Agenda'</value>
+  </data>
+  <data name="BITACORA Turno Con" xml:space="preserve">
+    <value>confirmo un turno en el modulo 'Agenda'</value>
+  </data>
+  <data name="BITACORA Turno Eli" xml:space="preserve">
+    <value>elimino un turno en el modulo 'Agenda'</value>
+  </data>
+  <data name="Bloqueado" xml:space="preserve">
+    <value>Bloqueado</value>
+  </data>
+  <data name="Buscar" xml:space="preserve">
+    <value>Buscar</value>
+  </data>
+  <data name="Buscar por" xml:space="preserve">
+    <value>Buscar por</value>
+  </data>
+  <data name="Calle y Numero" xml:space="preserve">
+    <value>Calle y Numero</value>
+  </data>
+  <data name="Cambiar Contraseña" xml:space="preserve">
+    <value>Cambiar Contraseña</value>
+  </data>
+  <data name="CAMBIOS Ate" xml:space="preserve">
+    <value>fue atendido exitosamente</value>
+  </data>
+  <data name="CAMBIOS Can" xml:space="preserve">
+    <value>cancelo su turno</value>
+  </data>
+  <data name="CAMBIOS Eli" xml:space="preserve">
+    <value>El turno se elimino del sistema</value>
+  </data>
+  <data name="CAMBIOS Sol" xml:space="preserve">
+    <value>solicito un turno</value>
+  </data>
+  <data name="Cancelar" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="Cancelar modificacion" xml:space="preserve">
+    <value>Cancelar modificacion</value>
+  </data>
+  <data name="Cancelar Turno" xml:space="preserve">
+    <value>Cancelar Turno</value>
+  </data>
+  <data name="CANCELARturno" xml:space="preserve">
+    <value>¿Esta seguro que desea cancelar este turno?</value>
+  </data>
+  <data name="Centro" xml:space="preserve">
+    <value>Centro</value>
+  </data>
+  <data name="Centro Medico" xml:space="preserve">
+    <value>Centro Medico</value>
+  </data>
+  <data name="CENTROok" xml:space="preserve">
+    <value>Se aplicaron los datos</value>
+  </data>
+  <data name="CLAVEerror1" xml:space="preserve">
+    <value>La contraseña no es la correcta</value>
+  </data>
+  <data name="CLAVEerror2" xml:space="preserve">
+    <value>Esta contraseña no coincide con la nueva</value>
+  </data>
+  <data name="CLAVEok" xml:space="preserve">
+    <value>Se cambio la contraseña</value>
+  </data>
+  <data name="Completo" xml:space="preserve">
+    <value>Completo</value>
+  </data>
+  <data name="Con el profesional:" xml:space="preserve">
+    <value>Con el profesional:</value>
+  </data>
+  <data name="Configuracion" xml:space="preserve">
+    <value>Configuracion</value>
+  </data>
+  <data name="Confirmacion de turno" xml:space="preserve">
+    <value>Confirmacion de turno</value>
+  </data>
+  <data name="Confirmar" xml:space="preserve">
+    <value>Confirmar</value>
+  </data>
+  <data name="Confirmar Asistencia" xml:space="preserve">
+    <value>Confirmar Asistencia</value>
+  </data>
+  <data name="Confirmar contraseña" xml:space="preserve">
+    <value>Confirmar contraseña</value>
+  </data>
+  <data name="Consultorio" xml:space="preserve">
+    <value>Consultorio</value>
+  </data>
+  <data name="Consultorio:" xml:space="preserve">
+    <value>Consultorio:</value>
+  </data>
+  <data name="Contraseña" xml:space="preserve">
+    <value>Contraseña</value>
+  </data>
+  <data name="Contraseña actual" xml:space="preserve">
+    <value>Contraseña actual</value>
+  </data>
+  <data name="Contraseña restablecida" xml:space="preserve">
+    <value>Contraseña restablecida</value>
+  </data>
+  <data name="Correo Electronico" xml:space="preserve">
+    <value>Correo Electronico</value>
+  </data>
+  <data name="Correo Electronico:" xml:space="preserve">
+    <value>Correo Electronico:</value>
+  </data>
+  <data name="Crear Orden" xml:space="preserve">
+    <value>Crear Orden</value>
+  </data>
+  <data name="Crear rol" xml:space="preserve">
+    <value>Crear rol</value>
+  </data>
+  <data name="Crear rol y agregar permisos" xml:space="preserve">
+    <value>Crear rol y agregar permisos</value>
+  </data>
+  <data name="Crear Turno" xml:space="preserve">
+    <value>Crear Turno</value>
+  </data>
+  <data name="Crear Usuario" xml:space="preserve">
+    <value>Crear Usuario</value>
+  </data>
+  <data name="CREARTURNOerror1" xml:space="preserve">
+    <value>El profesional seleccionado ya tiene un turno registrado para esa fecha y a ese horario o el consultorio se encuentra ocupado por otro profesional</value>
+  </data>
+  <data name="DATPACficha" xml:space="preserve">
+    <value>Las observaciones solo se aplican a pacientes ya registrados</value>
+  </data>
+  <data name="DATPROerror1" xml:space="preserve">
+    <value>Ya existe un profesional con este numero de matricula</value>
+  </data>
+  <data name="de forma particular" xml:space="preserve">
+    <value>de forma particular</value>
+  </data>
+  <data name="Desbloqueado" xml:space="preserve">
+    <value>Desbloqueado</value>
+  </data>
+  <data name="Descripcion" xml:space="preserve">
+    <value>Descripcion</value>
+  </data>
+  <data name="Descripcion del rol" xml:space="preserve">
+    <value>Descripcion del rol</value>
+  </data>
+  <data name="Descripcion del rol:" xml:space="preserve">
+    <value>Descripcion del rol:</value>
+  </data>
+  <data name="Desea Salir al Menu" xml:space="preserve">
+    <value>¿Desea Salir al Menu?</value>
+  </data>
+  <data name="DGVnoencontrado" xml:space="preserve">
+    <value>No se encontro ningun resultado para su busqueda.
+Pruebe otras opciones.</value>
+  </data>
+  <data name="Dia" xml:space="preserve">
+    <value>Dia</value>
+  </data>
+  <data name="Direccion" xml:space="preserve">
+    <value>Direccion</value>
+  </data>
+  <data name="DIRECCION Acerca de" xml:space="preserve">
+    <value>/   Acerca del Sistema</value>
+  </data>
+  <data name="DIRECCION Agenda" xml:space="preserve">
+    <value>/   Agenda</value>
+  </data>
+  <data name="DIRECCION Atencion" xml:space="preserve">
+    <value>/   Atencion</value>
+  </data>
+  <data name="DIRECCION Centro" xml:space="preserve">
+    <value>/   Centro Medico</value>
+  </data>
+  <data name="DIRECCION Conf. Clave" xml:space="preserve">
+    <value>/   Configuracion   /   Cambiar Contraseña</value>
+  </data>
+  <data name="DIRECCION Conf. Usuario" xml:space="preserve">
+    <value>/   Configuracion   /   Modificar Usuario</value>
+  </data>
+  <data name="DIRECCION Configuracion" xml:space="preserve">
+    <value>/   Configuracion</value>
+  </data>
+  <data name="DIRECCION Crear Turno" xml:space="preserve">
+    <value>/   Crear Turno</value>
+  </data>
+  <data name="DIRECCION Pacientes" xml:space="preserve">
+    <value>/   Pacientes</value>
+  </data>
+  <data name="DIRECCION Pacientes Mod." xml:space="preserve">
+    <value>/   Pacientes   /   Modificar Paciente</value>
+  </data>
+  <data name="DIRECCION Pacientes Reg." xml:space="preserve">
+    <value>/   Pacientes   /   Registrar Paciente</value>
+  </data>
+  <data name="DIRECCION Prof. Mod." xml:space="preserve">
+    <value>/   Profesionales   /   Modificar profesional</value>
+  </data>
+  <data name="DIRECCION Profesionales" xml:space="preserve">
+    <value>/   Profesionales</value>
+  </data>
+  <data name="DIRECCION Reg." xml:space="preserve">
+    <value>/   Registros del Sistema</value>
+  </data>
+  <data name="DIRECCION Reg. Bitacora" xml:space="preserve">
+    <value>/   Registros del Sistema   /   Bitacora de Eventos</value>
+  </data>
+  <data name="DIRECCION Reg. Control" xml:space="preserve">
+    <value>/   Registros del Sistema   /   Control de Cambios</value>
+  </data>
+  <data name="DIRECCION Reg. Respaldos" xml:space="preserve">
+    <value>/   Registros del Sistema   /   Gestion de Respaldos</value>
+  </data>
+  <data name="DIRECCION Roles" xml:space="preserve">
+    <value>/   Roles y Accesibilidad</value>
+  </data>
+  <data name="DIRECCION Usuarios" xml:space="preserve">
+    <value>/   Usuarios</value>
+  </data>
+  <data name="DIRECCION Usuarios Crear" xml:space="preserve">
+    <value>/   Usuarios   /   Modificar Usuario</value>
+  </data>
+  <data name="DIRECCION Usuarios Mod." xml:space="preserve">
+    <value>/   Usuarios   /   Crear Usuario</value>
+  </data>
+  <data name="Direccion:" xml:space="preserve">
+    <value>Direccion:</value>
+  </data>
+  <data name="Director:" xml:space="preserve">
+    <value>Director:</value>
+  </data>
+  <data name="Documento" xml:space="preserve">
+    <value>Documento</value>
+  </data>
+  <data name="Documento:" xml:space="preserve">
+    <value>Documento:</value>
+  </data>
+  <data name="El dia:" xml:space="preserve">
+    <value>El dia:</value>
+  </data>
+  <data name="El paciente" xml:space="preserve">
+    <value>El paciente</value>
+  </data>
+  <data name="El usuario" xml:space="preserve">
+    <value>El usuario</value>
+  </data>
+  <data name="El usuario es un medico profesional" xml:space="preserve">
+    <value>El usuario es un medico profesional</value>
+  </data>
+  <data name="El usuario solo podra leer" xml:space="preserve">
+    <value>El usuario solo podra leer</value>
+  </data>
+  <data name="Eliminar Observacion" xml:space="preserve">
+    <value>Eliminar Observacion</value>
+  </data>
+  <data name="Eliminar Paciente" xml:space="preserve">
+    <value>Eliminar Paciente</value>
+  </data>
+  <data name="Eliminar rol" xml:space="preserve">
+    <value>Eliminar rol</value>
+  </data>
+  <data name="Eliminar Turno" xml:space="preserve">
+    <value>Eliminar Turno</value>
+  </data>
+  <data name="Eliminar Usuario" xml:space="preserve">
+    <value>Eliminar Usuario</value>
+  </data>
+  <data name="ELIMINARpaciente" xml:space="preserve">
+    <value>¿Esta seguro que desea eliminar a este paciente?</value>
+  </data>
+  <data name="ELIMINARprofesional" xml:space="preserve">
+    <value>¿Esta seguro que desea eliminar a este profesional?</value>
+  </data>
+  <data name="ELIMINARrol" xml:space="preserve">
+    <value>Si elimina este rol, sus usuarios tendran un rol basico ¿Desea continuar?</value>
+  </data>
+  <data name="ELIMINARturno" xml:space="preserve">
+    <value>¿Esta seguro que desea eliminar este turno?</value>
+  </data>
+  <data name="ELIMINARusuario" xml:space="preserve">
+    <value>¿Esta seguro que desea eliminar a este usuario?</value>
+  </data>
+  <data name="ERRORcompleta" xml:space="preserve">
+    <value>Complete todos los datos</value>
+  </data>
+  <data name="ERRORdocumento" xml:space="preserve">
+    <value>Ya existe un usuario con este numero de documento</value>
+  </data>
+  <data name="Especialidad" xml:space="preserve">
+    <value>Especialidad</value>
+  </data>
+  <data name="Especialidad empeñada:" xml:space="preserve">
+    <value>Especialidad empeñada:</value>
+  </data>
+  <data name="Especialidad:" xml:space="preserve">
+    <value>Especialidad:</value>
+  </data>
+  <data name="Estado" xml:space="preserve">
+    <value>Estado</value>
+  </data>
+  <data name="Estado actual en el sistema:" xml:space="preserve">
+    <value>Estado actual en el sistema:</value>
+  </data>
+  <data name="Estado del usuario" xml:space="preserve">
+    <value>Estado del usuario</value>
+  </data>
+  <data name="Estado:" xml:space="preserve">
+    <value>Estado:</value>
+  </data>
+  <data name="Este consultorio ya tiene un profesional" xml:space="preserve">
+    <value>Este consultorio ya tiene un profesional</value>
+  </data>
+  <data name="Fecha del turno" xml:space="preserve">
+    <value>Fecha del turno</value>
+  </data>
+  <data name="Fecha y Hora:" xml:space="preserve">
+    <value>Fecha y Hora:</value>
+  </data>
+  <data name="Fecha/Hora" xml:space="preserve">
+    <value>Fecha/Hora</value>
+  </data>
+  <data name="Fecha/Hora:" xml:space="preserve">
+    <value>Fecha/Hora:</value>
+  </data>
+  <data name="Femenino" xml:space="preserve">
+    <value>Femenino</value>
+  </data>
+  <data name="Ficha Medica" xml:space="preserve">
+    <value>Ficha Medica</value>
+  </data>
+  <data name="Ficha Medica del Paciente" xml:space="preserve">
+    <value>Ficha Medica del Paciente</value>
+  </data>
+  <data name="Finalizar" xml:space="preserve">
+    <value>Finalizar</value>
+  </data>
+  <data name="Finalizar Consulta" xml:space="preserve">
+    <value>Finalizar Consulta</value>
+  </data>
+  <data name="Historial de Visitas" xml:space="preserve">
+    <value>Historial de Visitas</value>
+  </data>
+  <data name="Hora" xml:space="preserve">
+    <value>Hora</value>
+  </data>
+  <data name="Horario del turno" xml:space="preserve">
+    <value>Horario del turno</value>
+  </data>
+  <data name="ID de Profesional:" xml:space="preserve">
+    <value>ID de Profesional:</value>
+  </data>
+  <data name="ID de Turno:" xml:space="preserve">
+    <value>ID de Turno:</value>
+  </data>
+  <data name="ID de Usuario:" xml:space="preserve">
+    <value>ID de Usuario:</value>
+  </data>
+  <data name="ID del Paciente:" xml:space="preserve">
+    <value>ID del Paciente:</value>
+  </data>
+  <data name="Informacion del Paciente" xml:space="preserve">
+    <value>Informacion del Paciente</value>
+  </data>
+  <data name="Informacion del Profesional" xml:space="preserve">
+    <value>Informacion del Profesional</value>
+  </data>
+  <data name="Informacion del Turno" xml:space="preserve">
+    <value>Informacion del Turno</value>
+  </data>
+  <data name="Informacion del Usuario" xml:space="preserve">
+    <value>Informacion del Usuario</value>
+  </data>
+  <data name="Ingresar" xml:space="preserve">
+    <value>Ingresar</value>
+  </data>
+  <data name="Iniciar" xml:space="preserve">
+    <value>Iniciar</value>
+  </data>
+  <data name="Iniciar con otra cuenta" xml:space="preserve">
+    <value>Iniciar con otra cuenta</value>
+  </data>
+  <data name="Iniciar Sesion" xml:space="preserve">
+    <value>Iniciar Sesion</value>
+  </data>
+  <data name="Ir a modificacion de usuario" xml:space="preserve">
+    <value>Ir a modificacion de usuario</value>
+  </data>
+  <data name="Lista de Pacientes" xml:space="preserve">
+    <value>Lista de Pacientes</value>
+  </data>
+  <data name="Lista de patentes" xml:space="preserve">
+    <value>Lista de patentes</value>
+  </data>
+  <data name="Lista de Permisos" xml:space="preserve">
+    <value>Lista de Permisos</value>
+  </data>
+  <data name="Lista de profesionales" xml:space="preserve">
+    <value>Lista de profesionales</value>
+  </data>
+  <data name="Lista de roles" xml:space="preserve">
+    <value>Lista de roles</value>
+  </data>
+  <data name="Localidad" xml:space="preserve">
+    <value>Localidad</value>
+  </data>
+  <data name="LOGINbloqueado" xml:space="preserve">
+    <value>Este usuario no puede ingresar al sistema porque se encuentra BLOQUEADO.
+
+Consulte a algun adminstrador para que trate el problema.</value>
+  </data>
+  <data name="LOGINerror1" xml:space="preserve">
+    <value>La contraseña no concuerda con el usuario o el mismo esta bloqueado. Vuelva a intentarlo</value>
+  </data>
+  <data name="LOGINerror2" xml:space="preserve">
+    <value>El numero de documento no corresponde con ningun usuario</value>
+  </data>
+  <data name="Masculino" xml:space="preserve">
+    <value>Masculino</value>
+  </data>
+  <data name="Matricula" xml:space="preserve">
+    <value>Matricula</value>
+  </data>
+  <data name="MENUerror1" xml:space="preserve">
+    <value>No hay ningun turno proximamente</value>
+  </data>
+  <data name="Mes" xml:space="preserve">
+    <value>Mes</value>
+  </data>
+  <data name="Minutos" xml:space="preserve">
+    <value>Minutos</value>
+  </data>
+  <data name="Modificando datos de" xml:space="preserve">
+    <value>Modificando datos de</value>
+  </data>
+  <data name="Modificar datos de la Ficha Medica" xml:space="preserve">
+    <value>Modificar datos de la Ficha Medica</value>
+  </data>
+  <data name="Modificar Paciente" xml:space="preserve">
+    <value>Modificar Paciente</value>
+  </data>
+  <data name="Modificar Profesional" xml:space="preserve">
+    <value>Modificar Profesional</value>
+  </data>
+  <data name="Modificar Usuario" xml:space="preserve">
+    <value>Modificar Usuario</value>
+  </data>
+  <data name="Motivo de consulta" xml:space="preserve">
+    <value>Motivo de consulta</value>
+  </data>
+  <data name="Motivo:" xml:space="preserve">
+    <value>Motivo:</value>
+  </data>
+  <data name="No, volver" xml:space="preserve">
+    <value>No, volver</value>
+  </data>
+  <data name="Nombre" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="Nombre de la observacion" xml:space="preserve">
+    <value>Nombre de la observacion</value>
+  </data>
+  <data name="Nombre de usuario:" xml:space="preserve">
+    <value>Nombre de usuario:</value>
+  </data>
+  <data name="Nombre del centro" xml:space="preserve">
+    <value>Nombre del centro</value>
+  </data>
+  <data name="Nombre del paciente:" xml:space="preserve">
+    <value>Nombre del paciente:</value>
+  </data>
+  <data name="Nombre del profesional:" xml:space="preserve">
+    <value>Nombre del profesional:</value>
+  </data>
+  <data name="Nombre Persona" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="Nombre:" xml:space="preserve">
+    <value>Nombre:</value>
+  </data>
+  <data name="Nueva contraseña" xml:space="preserve">
+    <value>Nueva contraseña</value>
+  </data>
+  <data name="Nuevo Turno" xml:space="preserve">
+    <value>Nuevo Turno</value>
+  </data>
+  <data name="Numero de Documento" xml:space="preserve">
+    <value>Numero de Documento</value>
+  </data>
+  <data name="Numero de Matricula" xml:space="preserve">
+    <value>Numero de Matricula</value>
+  </data>
+  <data name="Numero de Matricula:" xml:space="preserve">
+    <value>Numero de Matricula:</value>
+  </data>
+  <data name="Numero de Telefono" xml:space="preserve">
+    <value>Numero de Telefono</value>
+  </data>
+  <data name="Numero de Telefono:" xml:space="preserve">
+    <value>Numero de Telefono:</value>
+  </data>
+  <data name="Obra Social" xml:space="preserve">
+    <value>Obra Social</value>
+  </data>
+  <data name="Obra Social:" xml:space="preserve">
+    <value>Obra Social:</value>
+  </data>
+  <data name="Observacion" xml:space="preserve">
+    <value>Observacion</value>
+  </data>
+  <data name="Observaciones" xml:space="preserve">
+    <value>Observaciones</value>
+  </data>
+  <data name="Opciones de Idioma" xml:space="preserve">
+    <value>Opciones de Idioma</value>
+  </data>
+  <data name="Opciones de Usuario" xml:space="preserve">
+    <value>Opciones de Usuario</value>
+  </data>
+  <data name="Otro" xml:space="preserve">
+    <value>Otro</value>
+  </data>
+  <data name="Paciente" xml:space="preserve">
+    <value>Paciente</value>
+  </data>
+  <data name="Paciente:" xml:space="preserve">
+    <value>Paciente:</value>
+  </data>
+  <data name="Pacientes" xml:space="preserve">
+    <value>Pacientes</value>
+  </data>
+  <data name="Pagando:" xml:space="preserve">
+    <value>Pagando:</value>
+  </data>
+  <data name="Pago:" xml:space="preserve">
+    <value>Pago:</value>
+  </data>
+  <data name="Para el paciente:" xml:space="preserve">
+    <value>Para el paciente:</value>
+  </data>
+  <data name="Para:" xml:space="preserve">
+    <value>Para:</value>
+  </data>
+  <data name="Permiso" xml:space="preserve">
+    <value>Permiso</value>
+  </data>
+  <data name="Permisos del nuevo rol" xml:space="preserve">
+    <value>Permisos del nuevo rol</value>
+  </data>
+  <data name="Peso" xml:space="preserve">
+    <value>Peso</value>
+  </data>
+  <data name="Peso:" xml:space="preserve">
+    <value>Peso:</value>
+  </data>
+  <data name="Por obra social" xml:space="preserve">
+    <value>Por obra social</value>
+  </data>
+  <data name="Por un/a:" xml:space="preserve">
+    <value>Por un/a:</value>
+  </data>
+  <data name="Precio Particular" xml:space="preserve">
+    <value>Precio Particular</value>
+  </data>
+  <data name="PROFatencion" xml:space="preserve">
+    <value>Los profesionales unicamente pueden ser registrados y eliminados en la ventana de Usuarios por un usuario con ese permiso</value>
+  </data>
+  <data name="Profesional" xml:space="preserve">
+    <value>Profesional</value>
+  </data>
+  <data name="Profesional:" xml:space="preserve">
+    <value>Profesional:</value>
+  </data>
+  <data name="Profesionales" xml:space="preserve">
+    <value>Profesionales</value>
+  </data>
+  <data name="Proximo Turno" xml:space="preserve">
+    <value>Proximo Turno</value>
+  </data>
+  <data name="Quitar permisos" xml:space="preserve">
+    <value>Quitar permisos</value>
+  </data>
+  <data name="Registrar Paciente" xml:space="preserve">
+    <value>Registrar Paciente</value>
+  </data>
+  <data name="Restablecer" xml:space="preserve">
+    <value>Restablecer</value>
+  </data>
+  <data name="Rol" xml:space="preserve">
+    <value>Rol</value>
+  </data>
+  <data name="Rol del usuario" xml:space="preserve">
+    <value>Rol del usuario</value>
+  </data>
+  <data name="Rol en el sistema:" xml:space="preserve">
+    <value>Rol en el sistema:</value>
+  </data>
+  <data name="Rol:" xml:space="preserve">
+    <value>Rol:</value>
+  </data>
+  <data name="ROLerror1" xml:space="preserve">
+    <value>Agregue una descripcion para el rol</value>
+  </data>
+  <data name="Roles" xml:space="preserve">
+    <value>Roles</value>
+  </data>
+  <data name="Roles &amp; Accesibilidad" xml:space="preserve">
+    <value>Roles y Accesibilidad</value>
+  </data>
+  <data name="Salir" xml:space="preserve">
+    <value>Salir</value>
+  </data>
+  <data name="Salir de la aplicacion" xml:space="preserve">
+    <value>Salir de la aplicacion</value>
+  </data>
+  <data name="Seleccionado:" xml:space="preserve">
+    <value>Seleccionado:</value>
+  </data>
+  <data name="Seleccionar Director" xml:space="preserve">
+    <value>Seleccionar Director</value>
+  </data>
+  <data name="Seleccionar Idioma" xml:space="preserve">
+    <value>Seleccionar Idioma</value>
+  </data>
+  <data name="Seleccionar Paciente" xml:space="preserve">
+    <value>Seleccionar Paciente</value>
+  </data>
+  <data name="Seleccionar Profesional" xml:space="preserve">
+    <value>Seleccionar Profesional</value>
+  </data>
+  <data name="Seleccionar Turno" xml:space="preserve">
+    <value>Seleccionar Turno</value>
+  </data>
+  <data name="Sexo" xml:space="preserve">
+    <value>Sexo</value>
+  </data>
+  <data name="Sexo:" xml:space="preserve">
+    <value>Sexo:</value>
+  </data>
+  <data name="Si, cancelar" xml:space="preserve">
+    <value>Si, cancelar</value>
+  </data>
+  <data name="Si, eliminar" xml:space="preserve">
+    <value>Si, eliminar</value>
+  </data>
+  <data name="Solo Lectura" xml:space="preserve">
+    <value>Solo Lectura</value>
+  </data>
+  <data name="Telefono" xml:space="preserve">
+    <value>Telefono</value>
+  </data>
+  <data name="Tipo" xml:space="preserve">
+    <value>Tipo</value>
+  </data>
+  <data name="Tipo de Sangre" xml:space="preserve">
+    <value>Tipo de Sangre</value>
+  </data>
+  <data name="Tipo de Sangre:" xml:space="preserve">
+    <value>Tipo de Sangre:</value>
+  </data>
+  <data name="Turnos de Hoy" xml:space="preserve">
+    <value>Turnos de Hoy</value>
+  </data>
+  <data name="Usuarios" xml:space="preserve">
+    <value>Usuarios</value>
+  </data>
+  <data name="Valor" xml:space="preserve">
+    <value>Valor</value>
+  </data>
+  <data name="Ver Ficha Medica" xml:space="preserve">
+    <value>Ver Ficha Medica</value>
+  </data>
+  <data name="Ver Informacion" xml:space="preserve">
+    <value>Ver Informacion</value>
+  </data>
+  <data name="Ver mas" xml:space="preserve">
+    <value>Ver mas</value>
+  </data>
+  <data name="Ver Paciente" xml:space="preserve">
+    <value>Ver Paciente</value>
+  </data>
+  <data name="Ver permisos" xml:space="preserve">
+    <value>Ver permisos</value>
+  </data>
+  <data name="Ver permisos de este rol" xml:space="preserve">
+    <value>Ver permisos de este rol</value>
+  </data>
+  <data name="Ver Profesional" xml:space="preserve">
+    <value>Ver Profesional</value>
+  </data>
+  <data name="Ver Turno" xml:space="preserve">
+    <value>Ver Turno</value>
+  </data>
+  <data name="Ver Visitas" xml:space="preserve">
+    <value>Ver Visitas</value>
+  </data>
+  <data name="Volver" xml:space="preserve">
+    <value>Volver</value>
+  </data>
+  <data name="Volver a inicio de sesion" xml:space="preserve">
+    <value>Volver a inicio de sesion</value>
+  </data>
+  <data name="Volver a Pacientes" xml:space="preserve">
+    <value>Volver a Pacientes</value>
+  </data>
+  <data name="Volver a Usuarios" xml:space="preserve">
+    <value>Volver a Usuarios</value>
+  </data>
+</root>

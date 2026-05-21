@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Turno</title>
+    <style>
+        table.border {
+            border-collapse: collapse;
+        }
+
+            table.border th {
+                padding: 5px;
+                border: 1px solid black;
+            }
+
+            table.border td {
+                padding: 5px;
+                border: 1px solid black;
+            }
+    </style>
+</head>
+
+<body>
+    <table style="width:100%">
+        <tr>
+            <td style="width:2%"></td>
+            <td height="200">
+                <table>
+                    <tr>
+                        <td style="font-size: 30px;font-weight: bold">@Centro</td>
+                    </tr>
+                    <tr>
+                        <td>@Direccion</td>
+                    </tr>
+                </table>
+            </td>
+            <td style="width:25%">
+                Contactos
+                <table class="border" style="width:100%">
+                    <tr>
+                        <td style="font-size:13px">Telefono: @Telefono</td>
+                    </tr>
+                    <tr>
+                        <td style="font-size:13px">Correo: @Correo</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="3" height="20">
+                <table align="center">
+                    <tr>
+                        <td align="center" style="font-size: 20px;font-weight: bold">Comprobante de Turno</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="3">
+                <table style="width:100%">
+                    <tr>
+                        <td>
+                            <table style="width:100%">
+                                <tr>
+                                    <td style="width:30%;font-weight:bold">Numero de Turno:</td>
+                                    <td style="width:10%;font-size:20px;border-bottom:1px solid black">@IDTurno</td>
+                                </tr>
+                            </table>
+                        </td>
+                        <td style="width:65%">
+                            <table style="width:100%">
+                                <tr>
+                                    <td style="width:20%;font-weight:bold">Fecha y Hora:</td>
+                                    <td style="width:70%;font-size:20px;border-bottom:1px solid black">@Fecha</td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="3">
+                <table width="100%">
+                    <tr>
+                        <td style="font-weight:bold;width:8%" align="center">Paciente:</td>
+                        <td style="width:92%;border-bottom:1px solid black">@Paciente</td>
+                    </tr>
+                    <tr>
+                        <td>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="3">
+                <table style="width:100%">
+                    <tr>
+                        <td style="width:45%">
+                            <table style="width:100%">
+                                <tr>
+                                    <td style="width:20%;font-weight:bold">Profesional:</td>
+                                    <td style="width:80%;border-bottom:1px solid black">@Profesional</td>
+                                </tr>
+                            </table>
+                        </td>
+                        <td style="width:55%">
+                            <table style="width:100%">
+                                <tr>
+                                    <td style="width:20%;font-weight:bold">Especialidad:</td>
+                                    <td style="width:80%;border-bottom:1px solid black">@Especialidad</td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="3" height="60">
+                <table align="center">
+                    <tr>
+                        <td align="center" style="font-size:9pt">Turno registrado en Medical Center Management System</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+    <div></div>
+</body>
+
+</html>

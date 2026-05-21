@@ -1,0 +1,478 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{771F3AE9-6619-4FB5-9E06-72D4671718C5}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>UI</RootNamespace>
+    <AssemblyName>UI</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BouncyCastle.Crypto, Version=1.8.9.0, Culture=neutral, PublicKeyToken=0e99375e54769942">
+      <HintPath>..\packages\BouncyCastle.1.8.9\lib\BouncyCastle.Crypto.dll</HintPath>
+    </Reference>
+    <Reference Include="FontAwesome.Sharp, Version=6.3.0.0, Culture=neutral, PublicKeyToken=d16d1e4e568ec10f, processorArchitecture=MSIL">
+      <HintPath>..\packages\FontAwesome.Sharp.6.3.0\lib\net472\FontAwesome.Sharp.dll</HintPath>
+    </Reference>
+    <Reference Include="Guna.UI2, Version=2.0.4.6, Culture=neutral, PublicKeyToken=8b9d14aa5142e261, processorArchitecture=MSIL">
+      <HintPath>..\packages\Guna.UI2.WinForms.2.0.4.6\lib\net472\Guna.UI2.dll</HintPath>
+    </Reference>
+    <Reference Include="itextsharp, Version=5.5.13.3, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>..\packages\iTextSharp.5.5.13.3\lib\itextsharp.dll</HintPath>
+    </Reference>
+    <Reference Include="itextsharp.xmlworker, Version=5.5.13.3, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>..\packages\itextsharp.xmlworker.5.5.13.3\lib\itextsharp.xmlworker.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ChildForms\frmControlCambios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChildForms\frmControlCambios.Designer.cs">
+      <DependentUpon>frmControlCambios.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChildForms\frmBitacora.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChildForms\frmBitacora.Designer.cs">
+      <DependentUpon>frmBitacora.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChildForms\frmAgenda.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChildForms\frmAgenda.Designer.cs">
+      <DependentUpon>frmAgenda.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChildForms\frmAtencion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChildForms\frmAtencion.Designer.cs">
+      <DependentUpon>frmAtencion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChildForms\frmCambiarContraseña.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChildForms\frmCambiarContraseña.Designer.cs">
+      <DependentUpon>frmCambiarContraseña.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChildForms\frmConfiguracion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChildForms\frmConfiguracion.Designer.cs">
+      <DependentUpon>frmConfiguracion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChildForms\frmRegistros.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChildForms\frmRegistros.Designer.cs">
+      <DependentUpon>frmRegistros.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChildForms\frmRespaldos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChildForms\frmRespaldos.Designer.cs">
+      <DependentUpon>frmRespaldos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChildForms\frmRoles.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChildForms\frmRoles.Designer.cs">
+      <DependentUpon>frmRoles.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CultureInfo\Res.es-AR.Designer.cs">
+      <DependentUpon>Res.es-AR.resx</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="DataForms\frmDatosCentro.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DataForms\frmDatosCentro.Designer.cs">
+      <DependentUpon>frmDatosCentro.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChildForms\frmCrearTurno.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChildForms\frmCrearTurno.Designer.cs">
+      <DependentUpon>frmCrearTurno.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DataForms\frmDatosPaciente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DataForms\frmDatosPaciente.Designer.cs">
+      <DependentUpon>frmDatosPaciente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DataForms\frmDatosProfesional.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DataForms\frmDatosProfesional.Designer.cs">
+      <DependentUpon>frmDatosProfesional.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DataForms\frmDatosUsuario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DataForms\frmDatosUsuario.Designer.cs">
+      <DependentUpon>frmDatosUsuario.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChildForms\frmInfoSystem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChildForms\frmInfoSystem.Designer.cs">
+      <DependentUpon>frmInfoSystem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmLogin2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLogin2.Designer.cs">
+      <DependentUpon>frmLogin2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmMenu2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMenu2.Designer.cs">
+      <DependentUpon>frmMenu2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModalForms\mdfrmCrearRol.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModalForms\mdfrmCrearRol.Designer.cs">
+      <DependentUpon>mdfrmCrearRol.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModalForms\mdfrmError.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModalForms\mdfrmError.Designer.cs">
+      <DependentUpon>mdfrmError.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModalForms\mdfrmFichaMedica.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModalForms\mdfrmFichaMedica.Designer.cs">
+      <DependentUpon>mdfrmFichaMedica.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChildForms\frmProfesionales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChildForms\frmProfesionales.Designer.cs">
+      <DependentUpon>frmProfesionales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChildForms\frmUsuarios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChildForms\frmUsuarios.Designer.cs">
+      <DependentUpon>frmUsuarios.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChildForms\frmPacientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChildForms\frmPacientes.Designer.cs">
+      <DependentUpon>frmPacientes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModalForms\mdfrmConfirmacionTurno.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModalForms\mdfrmConfirmacionTurno.Designer.cs">
+      <DependentUpon>mdfrmConfirmacionTurno.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModalForms\mdfrmInfoPaciente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModalForms\mdfrmInfoPaciente.Designer.cs">
+      <DependentUpon>mdfrmInfoPaciente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModalForms\mdfrmInfoProfesional.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModalForms\mdfrmInfoProfesional.Designer.cs">
+      <DependentUpon>mdfrmInfoProfesional.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModalForms\mdfrmInfoTurno.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModalForms\mdfrmInfoTurno.Designer.cs">
+      <DependentUpon>mdfrmInfoTurno.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModalForms\mdfrmInfoUsuario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModalForms\mdfrmInfoUsuario.Designer.cs">
+      <DependentUpon>mdfrmInfoUsuario.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModalForms\mdfrmEliminar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModalForms\mdfrmEliminar.Designer.cs">
+      <DependentUpon>mdfrmEliminar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModalForms\mdfrmOrden.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModalForms\mdfrmOrden.Designer.cs">
+      <DependentUpon>mdfrmOrden.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModalForms\mdfrmPacientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModalForms\mdfrmPacientes.Designer.cs">
+      <DependentUpon>mdfrmPacientes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModalForms\mdfrmPermisos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModalForms\mdfrmPermisos.Designer.cs">
+      <DependentUpon>mdfrmPermisos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModalForms\mdfrmProfesionales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModalForms\mdfrmProfesionales.Designer.cs">
+      <DependentUpon>mdfrmProfesionales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModalForms\mdfrmTurnos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModalForms\mdfrmTurnos.Designer.cs">
+      <DependentUpon>mdfrmTurnos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="CultureInfo\Res.en-US.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Res.en-US.resx</DependentUpon>
+    </Compile>
+    <Compile Include="CultureInfo\Res.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Res.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Utilities\OpcionCombo.cs" />
+    <EmbeddedResource Include="ChildForms\frmControlCambios.resx">
+      <DependentUpon>frmControlCambios.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChildForms\frmAgenda.resx">
+      <DependentUpon>frmAgenda.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChildForms\frmAtencion.resx">
+      <DependentUpon>frmAtencion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChildForms\frmBitacora.resx">
+      <DependentUpon>frmBitacora.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChildForms\frmCambiarContraseña.resx">
+      <DependentUpon>frmCambiarContraseña.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChildForms\frmConfiguracion.resx">
+      <DependentUpon>frmConfiguracion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChildForms\frmRegistros.resx">
+      <DependentUpon>frmRegistros.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChildForms\frmRespaldos.resx">
+      <DependentUpon>frmRespaldos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChildForms\frmRoles.resx">
+      <DependentUpon>frmRoles.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CultureInfo\Res.es-AR.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Res.es-AR.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DataForms\frmDatosCentro.resx">
+      <DependentUpon>frmDatosCentro.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChildForms\frmCrearTurno.resx">
+      <DependentUpon>frmCrearTurno.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DataForms\frmDatosPaciente.resx">
+      <DependentUpon>frmDatosPaciente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DataForms\frmDatosProfesional.resx">
+      <DependentUpon>frmDatosProfesional.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DataForms\frmDatosUsuario.resx">
+      <DependentUpon>frmDatosUsuario.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChildForms\frmInfoSystem.resx">
+      <DependentUpon>frmInfoSystem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmLogin2.resx">
+      <DependentUpon>frmLogin2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMenu2.resx">
+      <DependentUpon>frmMenu2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModalForms\mdfrmCrearRol.resx">
+      <DependentUpon>mdfrmCrearRol.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModalForms\mdfrmError.resx">
+      <DependentUpon>mdfrmError.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModalForms\mdfrmFichaMedica.resx">
+      <DependentUpon>mdfrmFichaMedica.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChildForms\frmProfesionales.resx">
+      <DependentUpon>frmProfesionales.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChildForms\frmUsuarios.resx">
+      <DependentUpon>frmUsuarios.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChildForms\frmPacientes.resx">
+      <DependentUpon>frmPacientes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModalForms\mdfrmConfirmacionTurno.resx">
+      <DependentUpon>mdfrmConfirmacionTurno.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModalForms\mdfrmInfoPaciente.resx">
+      <DependentUpon>mdfrmInfoPaciente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModalForms\mdfrmInfoProfesional.resx">
+      <DependentUpon>mdfrmInfoProfesional.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModalForms\mdfrmInfoTurno.resx">
+      <DependentUpon>mdfrmInfoTurno.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModalForms\mdfrmInfoUsuario.resx">
+      <DependentUpon>mdfrmInfoUsuario.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModalForms\mdfrmEliminar.resx">
+      <DependentUpon>mdfrmEliminar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModalForms\mdfrmOrden.resx">
+      <DependentUpon>mdfrmOrden.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModalForms\mdfrmPacientes.resx">
+      <DependentUpon>mdfrmPacientes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModalForms\mdfrmPermisos.resx">
+      <DependentUpon>mdfrmPermisos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModalForms\mdfrmProfesionales.resx">
+      <DependentUpon>mdfrmProfesionales.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModalForms\mdfrmTurnos.resx">
+      <DependentUpon>mdfrmTurnos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CultureInfo\Res.en-US.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Res.en-US.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CultureInfo\Res.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Res.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\image2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BE\BE.csproj">
+      <Project>{9e59b51f-ce3e-42ec-985e-630eff7152a0}</Project>
+      <Name>BE</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BLL\BLL.csproj">
+      <Project>{d026a08e-bd8b-4530-87ea-908f33dd53dd}</Project>
+      <Name>BLL</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\email.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\key.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hide.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\view.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\image.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\image1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\imagen4.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PlantillaTurno.html" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
